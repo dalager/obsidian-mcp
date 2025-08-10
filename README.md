@@ -115,12 +115,14 @@ Add to your MCP client configuration (e.g., Claude Desktop):
   }
 }
 
+```
 
 ## MCP Tools
 
 The server provides the following tools for AI assistants:
 
 ### `read_file`
+
 Read content from markdown files or metadata from binary files.
 
 ```json
@@ -133,6 +135,7 @@ Read content from markdown files or metadata from binary files.
 ```
 
 ### `write_file`
+
 Create or update markdown files with optional frontmatter.
 
 ```json
@@ -149,6 +152,7 @@ Create or update markdown files with optional frontmatter.
 ```
 
 ### `list_files`
+
 List files in vault directories with filtering.
 
 ```json
@@ -160,6 +164,7 @@ List files in vault directories with filtering.
 ```
 
 ### `search_content`
+
 Search for text across markdown files.
 
 ```json
@@ -174,6 +179,7 @@ Search for text across markdown files.
 ```
 
 ### `get_metadata`
+
 Get file metadata including frontmatter without full content.
 
 ```json
@@ -295,6 +301,7 @@ On startup, the server automatically verifies vault access and logs the top 10 f
 - Expected content structure is present
 
 **Example verification output:**
+
 ```
 [INFO] Starting vault verification process
 [INFO] Verifying vault access {"vaultName":"main","path":"/path/to/vault"}
@@ -322,6 +329,5 @@ MIT
 
 ## Support
 
-- [GitHub Issues](link-to-issues)
-- [Documentation](link-to-docs)
+- [GitHub Issues](https://github.com/dalager/obsidian-mcp/issues)
 - [MCP Protocol Documentation](https://modelcontextprotocol.io)
