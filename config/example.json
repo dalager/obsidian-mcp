@@ -1,0 +1,23 @@
+{
+  "vaults": [
+    {
+      "name": "main",
+      "path": "/path/to/your/obsidian-vault",
+      "allowedPaths": [
+        "notes/",
+        "projects/"
+      ]
+    },
+    {
+      "name": "work",
+      "path": "/path/to/work-vault"
+    }
+  ],
+  "fileExtensions": [
+    ".md",
+    ".png", 
+    ".pdf",
+    ".txt"
+  ],
+  "maxFileSize": "10MB"
+}
